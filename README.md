@@ -32,7 +32,7 @@ Amazon transaction reports
 Product catalog and category data
 
 Customer data files 
-🚀 How to Use
+
 
 Install Power BI Desktop (latest version recommended).
 
